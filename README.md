@@ -1,47 +1,51 @@
-# Hey, I’m Rowan Celestino  
+# Hey, I'm Rowan Celestino
 
-I’m a **Data Analyst** with a background in **Applied Behavior Analysis (ABA)** and a passion for transforming raw data into clear, actionable insights.  
-I build **dashboards, SQL queries, and Python analyses** that help teams make smarter business decisions.  
+My background is in Applied Behavior Analysis (ABA), where much of my work involved collecting behavioral data, recognizing patterns, and using those observations to guide decisions. That experience led me further into data analytics, automation, and AI.
 
-My goal: land a **data analytics role** where I can apply my skills in **SQL, Python, Power BI, and Excel** while continuously learning and growing.  
+I'm interested in building systems that do more than describe what has happened. I want to understand how data can be used to improve decisions, adapt to new information, and support measurable outcomes. My current interests are data engineering, AI implementation, and the relationship between human behavior and intelligent systems.
 
----
+## Projects
 
-## Featured Projects  
+### [SYMBIOS / PRAXIS](https://github.com/Romago10/SYMBIOS)
 
-### 1️⃣ [Retail Sales Dashboard – Superstore](https://github.com/Romago10/Project1-Superstore)  
-**Tools:** Excel, Power BI  
-- Built an **interactive sales & profit dashboard** with KPIs by region, category, and year.  
-- Demonstrated **data visualization, slicers, and executive storytelling**.  
+My current research and development project explores how humans and AI can learn to work together more effectively over time. SYMBIOS focuses on reciprocal adaptation, while PRAXIS is designed to evaluate whether AI assistance supports independent performance, skill acquisition, and transfer.
 
-*Sample Dashboard:*  
-![Superstore Dashboard](https://github.com/Romago10/Project1-Superstore/raw/main/powerbi/superstore_dashboard.png)<img width="1692" height="747" alt="Screenshot_Superstore_Dashboard" src="https://github.com/user-attachments/assets/fc1f3f24-8b16-4bc3-a70f-a4d2c3bffc40" />
+The local Python and SQLite prototype includes an event store, a synthetic SQL task harness, fixed and adaptive assistance policies, and a scripted comparison of those policies. It's an early research prototype, not evidence of improved human learning.
 
+**Tools:** Python, SQLite, experimental design, behavioral measurement
 
----
+### [Automated Job Search Digest](https://github.com/Romago10/n8n-job-digest)
 
-### 2️⃣ [Customer Revenue Analytics – SQL](https://github.com/Romago10/sql-customer-revenue-analytics)  
-**Tools:** SQL (SQLite), Excel  
-- Designed queries to **calculate customer lifetime value, order frequency, and total revenue**.  
-- Showcased **joins, aggregations, and business KPIs**.  
+I built an automated workflow to address a problem I was experiencing myself: spending too much time sorting through job listings. It brings together results from multiple sources, removes duplicates within a batch, scores listings against a configurable skill set, and turns the results into an email digest. The same approach can be adapted to other monitoring and reporting workflows.
 
-*Sample Query Output:*  
-```sql
-SELECT customer_id, SUM(revenue) AS total_revenue
-FROM orders
-GROUP BY customer_id
-ORDER BY total_revenue DESC
-LIMIT 10;
-```
+**Tools:** n8n, JavaScript, APIs, workflow automation
 
-### 3️⃣ [E-Commerce Transactions Analysis](https://github.com/Romago10/Project3-Ecommerce-Analysis)  
-**Tools:** Python (Pandas, Matplotlib, Seaborn), SQL, Power BI  
-- Cleaned and transformed raw e-commerce data into structured KPIs.  
-- Conducted **exploratory data analysis (EDA)** on revenue, categories, regions, and customers.  
-- Exported insights into **CSV rollups and Power BI dashboards**.  
+### [Customer & Revenue Analytics](https://github.com/Romago10/sql-customer-revenue-analytics)
 
-[View Live Notebook (HTML)](https://nbviewer.org/github/Romago10/Project3-Ecommerce-Analysis/blob/main/notebooks/Project3_Ecommerce_Analysis_Final.html)  
+A simulated retail database that I used to explore revenue trends, order frequency, and new versus returning customers. I built a reusable SQL view and used joins, aggregations, and window functions to answer business questions.
 
- *Sample Visualization:*  
-![Revenue Trend](https://github.com/Romago10/Project3-Ecommerce-Analysis/raw/main/powerbi/monthly_revenue_trend.png)
+**Tools:** SQL, SQLite, Excel
 
+### [E-Commerce Transactions Analysis](https://github.com/Romago10/Project3-Ecommerce-Analysis)
+
+An analytical workflow that takes transaction data through cleaning, exploratory analysis, KPI development, and export. The project includes a Jupyter notebook, SQL queries, CSV rollups, and charts prepared for Power BI.
+
+**Tools:** Python, pandas, SQL, Matplotlib, Seaborn
+
+[View the notebook](https://nbviewer.org/github/Romago10/Project3-Ecommerce-Analysis/blob/main/notebooks/Project3_Ecommerce_Analysis_Final.html)
+
+### [Superstore Sales & Profitability Dashboard](https://github.com/Romago10/Project1-Superstore)
+
+An interactive Power BI dashboard exploring sales, profitability, discounts, and product performance. I wanted to understand where high sales do and don't translate into strong profitability.
+
+**Tools:** Power BI, DAX, Excel
+
+<img width="720" alt="Superstore sales and profitability dashboard" src="https://github.com/user-attachments/assets/17a54a88-1ea8-40bd-a115-1e3218a8bf0b" />
+
+## What I'm working toward
+
+I'm building on my analytical foundation through data engineering and applied AI projects. I'm particularly interested in systems that can be tested, understood, and improved over time, and in opportunities where I can contribute to that kind of work.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/rowan-celestino/)
